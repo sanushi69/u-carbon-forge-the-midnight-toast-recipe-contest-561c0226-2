@@ -1,0 +1,1 @@
+Work the make.fun bounty u-carbon-forge-the-midnight-toast-recipe-contest-561c0226: build entry 2 as a total reset of entry 1 (a completely different midnight toast recipe and angle), judge brief first from RULES.txt, 3 candidates through the pairwise gate against the live top 10 with the TokenRouter second judge, and commit it in a fresh repo.
